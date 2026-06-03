@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+taskly.py
+taskly.egg-info/PKG-INFO
+taskly.egg-info/SOURCES.txt
+taskly.egg-info/dependency_links.txt
+taskly.egg-info/entry_points.txt
+taskly.egg-info/requires.txt
+taskly.egg-info/top_level.txt
